@@ -1,0 +1,50 @@
+# موسوعة الشخصيات والأزياء والعالم — مِرصاد الرماد
+
+## بطاقة العمل الأساسية
+
+العنوان: مِرصاد الرماد | النوع الأساسي: فانتازيا داكنة وأكشن | النبرة: حماسي، مشدود الإيقاع، غامض، سريع التصاعد | الجمهور: قرّاء المانهوا والأنمي العرب (15+)
+
+الفكرة المركزية: بعد نفيه بوصمة «صفر-رنين»، يستيقظ في يد طارق إسطرلاب مكسور ليقوده مع صانعة الفوانيس المتمردة ليلى نحو بوابة محظورة تغلي تحت المدينة.
+
+## الشخصيات والأزياء
+
+## شخصية: طارق المُنذِر
+- الجنس/النوع: ذكر
+- الدور: بطل القصة — مستيقظ أثر منبوذ
+- الهدف الخارجي: كشف حقيقة الانهيار القديم وانتزاع مفتاح البوابة قبل إعدام القطاع.
+- نقطة الضعف: بارد في ظاهره، متهور حين ينفجر غضبه، ويخفي إصاباته وأخطاره عن الحلفاء.
+- المظهر الثابت: العمر=22-year-old sleek Korean anime webtoon protagonist (NOT western beard) | البنية=tall athletic lean hunter silhouette | الوجه والعيون=sharp angular anime jawline, piercing glowing amber-gold eyes | الشعر=tousled jet-black anime hair and bangs framing sharp brow | العلامات=thin pale diagonal scar across left brow ridge | لوحة الألوان=high-collar midnight-indigo dark hunter trench coat, slate tactical inner turtleneck, glowing cracked gold-obsidian relic
+- الأزياء:
+  - زي: معطف صياد الشفق النيلي (Anime Hunter Coat) (من الفصل 1) | الفئة: trench-coat | اللون: #1F3557 | الوصف: High-collar midnight-indigo tailored hunter trench coat with brass collar clasp over dark slate tactical turtleneck, fingerless black gloves. | الخامات والألوان: Midnight indigo (#1C2541), tactical slate (#2B3348), antique gold trim (#E3A244).
+
+## شخصية: ليلى الحَدّاد
+- الجنس/النوع: أنثى
+- الدور: بطلة مشاركة — صانعة فوانيس الروح
+- الهدف الخارجي: اقتحام البوابة الذهبية وإيجاد شقيقها المفقود حيًا.
+- نقطة الضعف: تندفع نحو الخطر فور سماع أي خيط يخص شقيقها.
+- المظهر الثابت: العمر=21-year-old crisp Korean anime webtoon heroine | البنية=slim agile artisan combat stance | الوجه والعيون=expressive luminous warm amber-brown anime eyes | الشعر=glossy jet-black hair in sleek high ponytail with wispy side bangs | العلامات=no goggles on forehead; ornate glowing golden-glass soul lantern & dark fingerless tactical gloves | لوحة الألوان=cropped olive-slate high-collar tactical jacket, dark charcoal inner top, dark leather utility belt & gloves
+- الأزياء:
+  - زي: سترة الروح الزيتية القصيرة (Tactical Jacket) (من الفصل 1) | الفئة: غير محددة | اللون: #4B5939 | الوصف: Cropped olive-slate high-collar tactical jacket over dark charcoal ribbed top, strapped black utility belt and fingerless leather gloves. | الخامات والألوان: Olive-slate (#4C5B54), deep charcoal (#1F2229), burnished brass lantern (#F0B446).
+
+## المواقع والبيئات
+
+## موقع: حافة مِرصاد الرماد والجسور المعلّقة
+- التخطيط: المركز: القبة والحلقتان المذهبتان — الشرق: الجسر المنهار — الأسفل: هاوية الضباب القاتل.
+- المعالم: Towering obsidian-stone citadel, rotating broken brass celestial rings against icy twilight sky, narrow arched viaduct above roaring fog.
+- الإضاءة الافتراضية: Deep stormy indigo night sky torn by sharp gold lightning blooms.
+- الطقس والزمن: لحظة التسعين ثانية قبل الإظلام الكامل.
+- الألوان والخامات: Obsidian basalt (#141824), cobalt mist (#2C3E66), blazing gold arcs (#FFC145).
+
+## موقع: القطاع الممحي (الورشة السفلية وقفل الاستدعاء)
+- التخطيط: الأعلى: البئر الحلزوني — الوسط: الأعمدة المحفورة بختوم الاستدعاء — الخلف: منضدة فوانيس ليلى.
+- المعالم: Subterranean obsidian vault etched with erupting golden star-runes, shattering stone seal ceiling above.
+- الإضاءة الافتراضية: Pitch-black cavern shadows sliced cleanly by glowing golden runes and lantern blaze.
+- الطقس والزمن: تحت الأرض بعمق 200 متر — اهتزازات رنين مستمرة.
+- الألوان والخامات: Pitch obsidian (#0D0F16), molten gold runes (#FFB830), emerald-crimson hazard flash.
+
+## حقائق وقوانين العالم
+
+- [قانون القوة والثمن] لا يتفعل رنين الإسطرلاب أو فانوس الروح إلا بتصادم إرادة مستخدمه مع شظية أثرية؛ كل شحن طارئ يقتطع ذكرى حية من حامله. (حالة: locked، من الفصل 1)
+- [البنية المكانية] يتكون مِرصاد الرماد من القبة العليا والحلقات الدوارة، الجسر المعلّق، والقطاع الممحي في العمق 200 متر. (حالة: locked، من الفصل 1)
+- [القاعدة السرية (يُكشف لاحقًا)] وقود الفوانيس الصفراء في المدينة ليس نفطًا معدنيًا، بل ذكريات مقطّرة من المختفين داخل القطاع السابع. (حالة: approved، من الفصل 1)
+- [أزمة التسعين ثانية] تتعطل فوانيس الجسور كل غسق 90 ثانية أثناء تبديل تردد الحلقات، وهي النافذة الوحيدة لهجوم الصدوع دون رصد. (حالة: locked، من الفصل 1)

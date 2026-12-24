@@ -1,0 +1,194 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Amiri", "Cormorant Garamond", "IBM Plex Sans Arabic", Georgia, serif;
+  --font-comic: "Alexandria", "Plus Jakarta Sans", "IBM Plex Sans Arabic", sans-serif;
+  --font-sfx: "Lalezar", "Bangers", "Amiri", sans-serif;
+  --font-mono: "IBM Plex Mono", "IBM Plex Sans Arabic", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: var(--surface-paper);
+  --color-sheet: var(--surface-sheet);
+  --color-subtle: var(--surface-subtle);
+  --color-line: var(--border-line);
+  --color-line-strong: var(--border-line-strong);
+  --color-ink: var(--text-ink);
+  --color-muted: var(--text-muted);
+  --color-accent: var(--color-brand);
+  --color-accent-hover: var(--color-brand-hover);
+}
+
+:root {
+  --surface-paper: #f5f6f8;
+  --surface-sheet: #ffffff;
+  --surface-subtle: #eceff3;
+  --border-line: #dde2ea;
+  --border-line-strong: #c6ceda;
+  --text-ink: #111724;
+  --text-muted: #505e70;
+  --color-brand: #1d4ed8;
+  --color-brand-hover: #1e40af;
+}
+
+.dark {
+  --surface-paper: #0c1016;
+  --surface-sheet: #141922;
+  --surface-subtle: #1c2330;
+  --border-line: #252e3d;
+  --border-line-strong: #364255;
+  --text-ink: #f0f4f8;
+  --text-muted: #9aa8ba;
+  --color-brand: #60a5fa;
+  --color-brand-hover: #93c5fd;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--surface-paper);
+  color: var(--text-ink);
+}
+
+.font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-line-strong);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Comic lettering speech bubble crisp tails */
+.bubble-speech {
+  background: #ffffff;
+  color: #111827;
+  border: 2px solid #111827;
+  border-radius: 18px;
+  box-shadow: 0 3px 0 rgba(17, 24, 39, 0.14);
+}
+
+.bubble-tail-right::after,
+.bubble-tail-left::after,
+.bubble-tail-center::after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  width: 14px;
+  height: 14px;
+  background: #ffffff;
+  border-right: 2px solid #111827;
+  border-bottom: 2px solid #111827;
+  transform: rotate(45deg);
+}
+
+.bubble-tail-right::after {
+  right: 22px;
+}
+
+.bubble-tail-left::after {
+  left: 22px;
+}
+
+.bubble-tail-center::after {
+  left: 50%;
+  margin-left: -7px;
+}
+
+.bubble-thought {
+  background: #f8fafc;
+  color: #1e293b;
+  border: 2px dashed #334155;
+  border-radius: 999px;
+}
+
+.bubble-narration {
+  background: #fefce8;
+  color: #1c1917;
+  border: 1.5px solid #292524;
+  border-radius: 2px;
+  box-shadow: 0 2px 0 rgba(28, 25, 23, 0.18);
+}
+
+.bubble-sfx {
+  background: transparent;
+  color: #fef3c7;
+  text-shadow:
+    -2px -2px 0 #111827,
+    2px -2px 0 #111827,
+    -2px 2px 0 #111827,
+    2px 2px 0 #111827,
+    0 4px 10px rgba(0, 0, 0, 0.55);
+  border: none;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Open-source BloomBooks/comical-js (MIT) vector balloon layer */
+.comical-panel-stage {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+}
+
+.comical-panel-stage > canvas,
+.comical-panel-stage > svg.comical-generated {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.32));
+}
+
