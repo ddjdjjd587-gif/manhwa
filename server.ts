@@ -7929,9 +7929,9 @@ app.post("/api/studio/generate-storyboard", async (req: Request, res: Response) 
    - في أول لوحة من كل sceneIndex في الحاضر جسّد **وسيلة الوصول والانتقال (entryTransition)** والتوقيت الساعي (clockTime) بصريًا داخل action وenglishVisualPrompt.
    - إذا تضمنت النبضة **دليلًا بصريًا صامتًا مزروعًا في الخلفية**، أدرجه بوضوح كعنصر طبيعي في زاوية المشهد أو الخلفية داخل englishVisualPrompt **دون فضحه أو تفسيره في فقاعات الحوار**.
    - أظهر الأغراض المحمولة في **requiredProps** لكل مشهد داخل handAndPropAction وenglishVisualPrompt. **تحذير حاسم**: إذا كان الغرض هاتفًا أو ساعة أو وثيقة ذات كتابة/وقت، فاطلب في englishVisualPrompt **سطح شاشة/وجه ساعة فارغ ونظيف تمامًا بلا أي كتابة أو أرقام أو عقارب**، وضع النص العربي والإنجليزي والوقت داخل حقل **screenOverlays** ليُركّب بالكود بدقة مثالية!
-2. تشابك اللوحات المتتالية (Visual & Motion Interlocking):
-   - اجعل priorState في كل لوحة امتدادًا مباشرًا لـ resultingState في اللوحة السابقة لها (وعند الانتقال بين flashback والحاضر أو لخط موازٍ وضّح لحظة القطع البصري).
-   - بادل بين اللقطات وفق motionRules: Wide Establishing ← Over-the-Shoulder ← Dutch-Tilt Action ← Extreme Close-Up ← Silent Reaction ← Impact/Cliffhanger.
+2. تشابك اللوحات المتتالية وتوزيع قواعد الحركة والكاميرا تلقائيًا:
+   - اجعل priorState في كل لوحة امتدادًا مباشرًا لـ resultingState في اللوحة السابقة لها.
+   - **توزيع سينمائي إلزامي (ممنوع تكرار نفس نوع اللقطة أو الزاوية في لوحتين متتاليتين)**: اختر تلقائيًا لكل لوحة framingCode مختلف من «motionRules» المتاحة (بحيث تتنوع اللوحات تلقائيًا بين Wide Establishing، Low-Angle Hero Rush، Over-the-Shoulder، Extreme Close-Up، Dutch-Tilt Action، وSilent Reaction). اضبط shotType وcameraAngle وblockingAxis بما يتناسب حُكمًا مع طبيعة الحدث في كل نبضة.
 3. الحوار والسرد الاحترافي (ثنائي اللغة AR + EN):
 ${buildManhwaDialogueRulesPrompt(req.body?.arabicStylePreset, Array.isArray(characters) ? characters : [])}
    - ممنوع تسرّب عبارات القواعد (مثل «دون أي تفسير خارق» أو «منتصف الليل المزيف») إلى فقاعات الحوار أو وصف action.

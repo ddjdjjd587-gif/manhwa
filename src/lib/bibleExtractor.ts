@@ -1113,6 +1113,13 @@ export function extractBibleLocallyFromProject(
     if (!name || name.length < 2 || name.length > 28) return;
     const key = normalizeArabicEntityKey(name);
     if (!key || NON_CHARACTER_SPEAKERS.has(key)) return;
+    if (
+      /^(?:الرسالة|الرساله|الهاتف|التذكرة|التذكره|الساعة|الساعه|الورقة|الورقه|الملف|الملفه|الكشاف|الفانوس|البوابة|البوابه|الرسائل|التقارير|التقرير|الاسطرلاب|الإسطرلاب|الزر|الزرع|الخاتم|العقد|الوشاح|الوسادة|السيارة|السياره|المركبة|المركبه|المخطط|المخططه|الدفتر|الكتاب|الكتب|الاداة|الاداه|الادوات|العدسة|العدسه)$/i.test(
+        name,
+      )
+    ) {
+      return;
+    }
     if (!charMap.has(key)) {
       charMap.set(key, {
         canonicalName: name,

@@ -77,10 +77,20 @@ function scoreCharacterVisualMention(
   char: CharacterEntry,
 ): { matched: boolean; score: number } {
   const canonical = normalizeArabicEntityKey(char.canonicalName);
+  const nameFirst = canonical.split(" ")[0] || "";
+  if (
+    nameFirst.length <= 2 &&
+    /^(?:صمام|بخار|فانوس|ساعة|هاتف|جوال|شاشة|مقبض|بوابة|ممر|أرضية|بلاط|ثلمة|مخطط|دبوس|طباشير|وشاح|حذاء|ربطة|قبعة|نظارة|مكتب|عربة|مرآب|صمام|عتلة|كوة|درابزين|مستودع|رسالة|تذكرة|مصباح|درج|أعمدة|تمثال|نافورة|باب|سكة|مسرح|محطة)$/i.test(
+      nameFirst,
+    )
+  ) {
+    return { matched: false, score: 0 };
+  }
+
   const tokens = [
     canonical,
     ...char.aliases.map((a) => normalizeArabicEntityKey(a)),
-    canonical.split(" ")[0] || "",
+    nameFirst,
   ].filter((t) => t.length >= 2);
 
   let earliestVisualIdx = Number.POSITIVE_INFINITY;
